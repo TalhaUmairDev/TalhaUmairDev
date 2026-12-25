@@ -8,6 +8,12 @@ I build plugins and storefronts for teams that manage online stores and learning
 
 ## Featured work
 
+### [WP Payment Lab · Stripe and PayPal](https://github.com/TalhaUmairDev/wp-payment-lab)
+
+One USD 12.50 sandbox checkout, two payment APIs. The WP-CLI commands create hosted checkouts, separate PayPal approval from capture and verify the provider response against the original amount, currency and reference.
+
+[PHP implementation](https://github.com/TalhaUmairDev/wp-payment-lab/blob/main/wp-payment-lab.php) · [17 offline checks](https://github.com/TalhaUmairDev/wp-payment-lab/blob/main/tests/run.php)
+
 ### [Elementor Link Drift](https://github.com/TalhaUmairDev/elementor-link-drift)
 
 A checkout button can return HTTP 200 and still send customers to a staging store. This WP-CLI tool compares saved Elementor links before and after migration. A finding such as `stale-host 82/a42/button/link/url` points to the post, widget and setting to inspect.
