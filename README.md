@@ -4,7 +4,31 @@
 
 I build WordPress sites and tools for the people who run them. I’m particularly interested in the work that happens behind a storefront, from preparing a product catalog to tracking a deposit and collecting the balance on delivery.
 
-## Selected projects
+## Project directory
+
+| Project | What to look for |
+| --- | --- |
+| [WooCommerce Stock Cover](https://github.com/TalhaUmairDev/woo-stock-cover) | Reorder estimates from 30 days of sales, quantity refunds and shared variation stock |
+| [WordPress Media Audit](https://github.com/TalhaUmairDev/wp-media-audit) | A read-only WP-CLI command with paginated image queries and CSV or JSON output |
+| [Case Study Library](https://github.com/TalhaUmairDev/custom-post) | Custom post types, service taxonomies and an Elementor-friendly shortcode |
+| [Catalog Check](https://github.com/TalhaUmairDev/catalog-check) | An offline JavaScript tool for checking WooCommerce CSV files |
+| [PDF Generation](https://github.com/TalhaUmairDev/PDF-Generation-) | PDF generation project |
+
+[Browse all public repositories](https://github.com/TalhaUmairDev?tab=repositories)
+
+## Code walkthroughs
+
+### [Stock Cover](https://github.com/TalhaUmairDev/woo-stock-cover/blob/main/woo-stock-cover.php)
+
+Two variations may sell separately but draw from the same inventory. The report groups demand by the product that owns the stock before calculating a reorder quantity. [The tests](https://github.com/TalhaUmairDev/woo-stock-cover/blob/main/tests/run.php) simulate a shared stock pool across two pages of orders.
+
+### [Media Alt Review](https://github.com/TalhaUmairDev/wp-media-audit/blob/main/wp-media-audit.php)
+
+This command separates missing metadata from empty descriptions so editors can check each image in context. It leaves the media library unchanged.
+
+```sh
+wp media-alt review --format=json --batch=100
+```
 
 ### [Catalog Check](https://github.com/TalhaUmairDev/catalog-check)
 
