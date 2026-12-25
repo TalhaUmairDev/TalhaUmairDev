@@ -2,54 +2,37 @@
 
 **Senior WordPress Developer · WooCommerce · PHP · JavaScript**
 
-I build WordPress sites and tools for the people who run them. I’m particularly interested in the work that happens behind a storefront, from preparing a product catalog to tracking a deposit and collecting the balance on delivery.
+I build plugins and storefronts for teams that manage online stores and learning sites. My work ranges from order workflows and inventory reports to Elementor migrations and custom WordPress content models.
 
-## Project directory
+[LinkedIn](https://www.linkedin.com/in/muhammad-talha-umair-a494a186/) · [All repositories](https://github.com/TalhaUmairDev?tab=repositories) · Open to remote WordPress engineering roles
 
-| Project | What to look for |
+## Featured work
+
+### [Elementor Link Drift](https://github.com/TalhaUmairDev/elementor-link-drift)
+
+A checkout button can return HTTP 200 and still send customers to a staging store. This WP-CLI tool compares saved Elementor links before and after migration. A finding such as `stale-host 82/a42/button/link/url` points to the post, widget and setting to inspect.
+
+[Comparison logic](https://github.com/TalhaUmairDev/elementor-link-drift/blob/main/elementor-link-drift.php) · [Migration tests](https://github.com/TalhaUmairDev/elementor-link-drift/blob/main/tests/run.php)
+
+### [WooCommerce Refund Desk](https://github.com/TalhaUmairDev/woo-refund-desk)
+
+Customers request a refund from their order page. Managers review the reason and record a decision. The plugin keeps approval separate from payment so the manager can verify taxes, stock and the amount in WooCommerce before issuing a refund.
+
+[Order workflow](https://github.com/TalhaUmairDev/woo-refund-desk/blob/main/woo-refund-desk.php) · [Permission and state tests](https://github.com/TalhaUmairDev/woo-refund-desk/blob/main/tests/run.php)
+
+## More projects
+
+| Project | What it does |
 | --- | --- |
-| [WooCommerce Stock Cover](https://github.com/TalhaUmairDev/woo-stock-cover) | Reorder estimates from 30 days of sales, quantity refunds and shared variation stock |
-| [WordPress Media Audit](https://github.com/TalhaUmairDev/wp-media-audit) | A read-only WP-CLI command with paginated image queries and CSV or JSON output |
-| [Case Study Library](https://github.com/TalhaUmairDev/custom-post) | Custom post types, service taxonomies and an Elementor-friendly shortcode |
-| [Catalog Check](https://github.com/TalhaUmairDev/catalog-check) | An offline JavaScript tool for checking WooCommerce CSV files |
-| [PDF Generation](https://github.com/TalhaUmairDev/PDF-Generation-) | PDF generation project |
+| [LearnDash Progress Panel](https://github.com/TalhaUmairDev/learndash-progress-panel) | Shows each learner their enrolled courses and progress with an option to hide completed courses. |
+| [WooCommerce Stock Cover](https://github.com/TalhaUmairDev/woo-stock-cover) | Estimates reorder quantities using 30 days of sales, refunds and shared variation inventory. |
+| [WordPress Media Audit](https://github.com/TalhaUmairDev/wp-media-audit) | Exports missing or empty image descriptions for editorial review using WP-CLI. |
+| [Catalog Check](https://github.com/TalhaUmairDev/catalog-check) | Checks WooCommerce CSV files in the browser for duplicate SKUs and pricing errors. |
+| [Case Study Library](https://github.com/TalhaUmairDev/custom-post) | Filters projects by service using a custom post type, taxonomy and shortcode. |
+| [PDF Generation](https://github.com/TalhaUmairDev/PDF-Generation-) | Generates a downloadable PDF from WordPress form submissions and sends a copy by email. |
 
-[Browse all public repositories](https://github.com/TalhaUmairDev?tab=repositories)
+**Try a demo without WordPress** — [Download Catalog Check](https://github.com/TalhaUmairDev/catalog-check/archive/refs/heads/main.zip), unzip it, open `index.html` and choose **Try sample data**.
 
-## Code walkthroughs
+## Tools I use
 
-### [Stock Cover](https://github.com/TalhaUmairDev/woo-stock-cover/blob/main/woo-stock-cover.php)
-
-Two variations may sell separately but draw from the same inventory. The report groups demand by the product that owns the stock before calculating a reorder quantity. [The tests](https://github.com/TalhaUmairDev/woo-stock-cover/blob/main/tests/run.php) simulate a shared stock pool across two pages of orders.
-
-### [Media Alt Review](https://github.com/TalhaUmairDev/wp-media-audit/blob/main/wp-media-audit.php)
-
-This command separates missing metadata from empty descriptions so editors can check each image in context. It leaves the media library unchanged.
-
-```sh
-wp media-alt review --format=json --batch=100
-```
-
-### [Catalog Check](https://github.com/TalhaUmairDev/catalog-check)
-
-A browser tool for reviewing a WooCommerce CSV before import. It points duplicate SKUs back to the original record and checks regular and sale prices. Catalog data stays on the device.
-
-[Download the project](https://github.com/TalhaUmairDev/catalog-check/archive/refs/heads/main.zip), unzip it and open `index.html`. Choose **Try sample data** to find three issues in five products.
-
-### [Case Study Library](https://github.com/TalhaUmairDev/custom-post)
-
-A WordPress plugin for agencies that want to publish a case study once and show it on several service pages. It combines a custom post type, a hierarchical taxonomy and a responsive grid. A service page can request its three latest store projects with one shortcode.
-
-```text
-[tud_studies service="woocommerce" limit="3"]
-```
-
-[Plugin source](https://github.com/TalhaUmairDev/custom-post/blob/main/custom-post.php) · [Shortcode tests](https://github.com/TalhaUmairDev/custom-post/blob/main/tests/shortcode.php)
-
-## What I work on
-
-- **WooCommerce operations** — advance deposits, cash on delivery, payment verification and order notifications
-- **Storefronts** — dynamic product archives, custom fields, Elementor templates and mobile layouts
-- **Site maintenance** — performance profiling, caching, migrations and content integrity checks
-
-I work with PHP, JavaScript, MySQL, WordPress hooks, REST APIs, ACF, Elementor and Git. I’m open to remote WordPress and WooCommerce engineering roles.
+PHP, JavaScript, MySQL, WordPress hooks, REST APIs, WP-CLI, WooCommerce, LearnDash, ACF, Elementor and Git.
